@@ -1,6 +1,34 @@
 {
- "atualizado": "2026-12-14T01:33:16Z",
+ "atualizado": "2026-12-15T07:18:58Z",
  "noticias": [
+  {
+   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-14T15:05:00Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-14T12:08:09Z",
+   "tema": "Renda e benefícios"
+  },
+  {
+   "titulo": "Inadimplência dos consumidores gaúchos renova recorde e das empresas segue a maior do país",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUUFtS21yQjE1TDJkeDFnSWM2OXBpWjZhUmNGR2NGekZMdUJ0enprMmxwN0EyWmhuRXVMZ3NSRWo3SzJoRnVaMFBsMFV3TXhMb2pjamFpSkQ5R251SDNlckRzVTlia0xZMnR6RlpLUEZ3cW9acG1pbVdGbU9GeFdLd3Z4RHVSNmo2M0hYSzFCemdWcnJ1WnJiYnZwdDBnM3pPV2tKbmtKbDZkOWJPNFVRa2lsS29BWUFRMWUtTkJDTzV6X0Z4a1o5Tk11QUJCT2ZyWG94RkJqYjZVZnR6MGF4SUhwZENOZ19lZ2FwZ0tLVXlXdDJGT2plM0tIQmpYeTgyWHlCVW1jNGc2S0ZkNTdRNlFfZ2dFRkt1U1dQSk1B?oc=5",
+   "fonte": "GZH",
+   "data": "2026-12-14T10:32:43Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Endividamento cresce, mas inadimplência cai ao menor nível; entenda a diferença",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnJOMXQ4YVRLMzhORDMxREktc0RPa283YmRIY3B4NG1PeXlGekRGOURyblUydnp1UXZKR1FLd0prX2lfeXM4enVuOWJpNkJQaFJYVG5OYW0zNHktdkpGbjNiNVdsd3JXNnV5bmZPTi1HX3pvekVpZWR4cVgwem9HaERpMlFSWjBSdGFjTEtELUhJcjBuUklidDM0X1YtSEt4blVNSlpaV2N0cDU2NlJlWXNOUGtXMFpqMnJLaQ?oc=5",
+   "fonte": "R7",
+   "data": "2026-12-14T05:00:00Z",
+   "tema": "Dívidas e crédito"
+  },
   {
    "titulo": "Ex-BBB, economista Gil do Vigor aposta em educação financeira contra superendividamento",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXk0XzJ5WVVQVU1lVXk1ZU96TEFWYXh2TzZ2dkJvOHdLbEpnTjNhZVhSUTc4RF9UcFlTQ0NvUk4wZGVWX2VwOElOUHRiSjFGWVdCYWRvX0t2VEFwT3Qzd2hIMkFvMFhielhKOFg3c1Jvd2lrSzF3dHVyLUZrUnhpMWhpdzBVZDhxejlKbU9kREpnaUE0UmVzVG5rOFFmQlJjTV9qejFjbGtqVGVGWnpROFlGNER2VGphOEIzZjZTbGtFWTltZHhibThoLXNwZS0tRXBtWEdyZk5nQdIB6AFBVV95cUxPZ3loUkdJaHZhVktRdVppdzFzUTV0bVdOQlotbkNGbzJsUUtCMFJJaWdtcGJvNjh2bzNzdGN6Mm5XN2RYMThraVh5bGJoM2h5am5XWEFoM3dSYURaaW5ObW1BRGlRTndNNlN2ZWVfUDFMRTNHR1I0MkFWVVNIREpfaDJNTEdrNlFmWEQ2RHNUcTI4UVNSaWZYUVhrWmtueDlrWTFfc3hEd3I1YjhCa3FMMFJEUkFoSzRULXI5eWU5Zk1lVXRuQkJHU1M3UjBYN3RpX3V2aXBMLUN3Ym5BY041eW5QWGtEbFdR?oc=5",
@@ -531,34 +559,6 @@
    "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
    "fonte": "g1",
    "data": "2026-12-07T20:22:03Z",
-   "tema": "Golpes e apostas"
-  },
-  {
-   "titulo": "Inadimplência ameaça empurrar economia brasileira para a recessão em 2027",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbF96ck5Bc3lCQWhTSlZhbnI5cEFkTFhIMFRWc2k0TTlycndPaXVaWjkyUnRvUVNhdXlMUFFWVVFXTWY3VWpNUFJYb3FqMGtzbVpRM2lSVVJVSGJUb3hrc3B2ektkZ3U0eko2VVhhak94LTlSRVY3X1ZBN2JkZFRBdEpVX0pkSGxPQzBPZm9qVktEZVdaTlBTYmlXV3JzdjdvWmd1WkZGU25ycG4talE?oc=5",
-   "fonte": "VEJA",
-   "data": "2026-12-07T13:32:08Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Mercado eleva previsão da inflação para 5,18% em 2026",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-07T13:08:00Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "O nó das dívidas",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XdjVGODJ5b1JqZHpGN0pzNlg0ekJGbnB4X1NLN3NQcDFNS3dtc0IyeF9Pd3BlVG44WnlLWGN1WDR1eFBnLWlVVzNDMDFLQ1JNcmRSdDlhUm1tTkZxY1RtZ2tB?oc=5",
-   "fonte": "Estadão",
-   "data": "2026-12-07T06:00:00Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Gleisi cobra votação de MP que proíbe bets e cita aumento do consumo das famílias",
-   "link": "https://www.infomoney.com.br/politica/gleisi-cobra-votacao-mp-proibicao-bets/",
-   "fonte": "InfoMoney",
-   "data": "2026-12-06T17:17:48Z",
    "tema": "Golpes e apostas"
   }
  ]
