@@ -1,6 +1,48 @@
 {
- "atualizado": "2026-12-22T17:23:19Z",
+ "atualizado": "2026-12-23T17:00:10Z",
  "noticias": [
+  {
+   "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-23T13:48:54Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-23T13:36:00Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-23T12:00:32Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "Lei do Primeiro Emprego muda regras para contratações de jovens; FGTS será menor",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-23T03:00:00Z",
+   "tema": "Renda e benefícios"
+  },
+  {
+   "titulo": "Endividamento compromete orçamento de quase 82% das famílias brasileiras",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX3piejFrM2hQUy1hbHg5VzRaZE15SVQ3Q25RUmxsVUxtQ1oycTFjWGZCMEJkSnQ5VUVJNHYzQmMxT3FnOUU3VnRPaWFOVzB0cHdqZ3VvaVU4REpuY3h2SE5HazdQME1xUHhCc1FuSE5CR0ZmLXYybGw1amQ0WGNscHpXSGtfNU1mcHprd0F0UTRiMDNGWmJJdTZpdE10X1FwRTJCME1hTG9zWFJsTHdDNW9TR201SDYwT1NxR0JGNVh5UXlheDZ5VzdPaG1PUXJST1HSAeABQVVfeXFMTzNaaWR6R19tcjRaYmpVaDZiTDVRY3NxbUROSEsxYjFTUlRyUEh6cmlYeVJxU3g0bzYwZE1KUVJjMFo4MTMtZm8wTlB2TmFXT1FJZWZRcFg0YkpFbUNNZ0UyUVU3NzhmTU1XQkJJcWFlU2JlaWF4VVhZMVRPeU1RZm14T1dqYjhZc1k3TmJ6RnJYTWlYRmJHbVZMR1pndEV5a01ra2ZvQ0FCMUNJaTQtRTVNVFdMZzlNTG1nOW10NmxxMHhXOU5SZW5TWVZldmJySEl5LVp4aDdkZlNWd2E2ckc?oc=5",
+   "fonte": "g1",
+   "data": "2026-12-22T22:58:11Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Inadimplência sobe 12,7% no Ceará",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ0M4MWhXNHVTb3EtUFMwTjB0d1l0cFNYY3lVYU1YNnR1Qk4xUDEyYXEwQjg0NVgzZDZIVml3d01pUVYxX2h2ZE14OU1pb2pBV0NTUEdGQXRsd3NvNUpFNDZjYWNxR0hrUDFWRWZIRVRYSV96NmEwNE1ZbFRGdm5Qd0ZQRTVxWDBnOFdkaHNYYVp1cC12eTk1c0poVXZBaEkweklIcmVR0gG0AUFVX3lxTFBUU2w4ek1qelI1bDNCVzUzaWI5ZFI4Yk96RTJ0RE5VZXZXNmlFMzVPYkE3OF9mdVBlbGUxT1A5dHZwSl9MeHRrNVdTd2pGRjkydy1XemVzSUFwZWk3NVZCQnRxU3kyQWpfa2JxWVdGUU9sUVVOb0FvQVVSdF83UTdVUC1MckhvYUR4MTF4QXJvbklqV0MwSko4eVc4S1doWDl5ZnNPTGlDLXg0ZTBQTElqVVZSbw?oc=5",
+   "fonte": "g1",
+   "data": "2026-12-22T22:57:16Z",
+   "tema": "Dívidas e crédito"
+  },
   {
    "titulo": "Seguro de vida movimenta R$ 33,88 bilhões até outubro e cresce acima da inflação",
    "link": "https://www.infomoney.com.br/minhas-financas/seguro-de-vida-movimenta-r-3388-bilhoes-ate-outubro-e-cresce-acima-da-inflacao/",
@@ -20,6 +62,13 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE1qU0g5YnpnS0FqUGZONFhPcThKSWgxSDdub2UxdjdLUFduOEd1ZWp0a0VCUXBXT1BqOXU4SXpPdWdvT0tDTGpzTi10RDhJYWYySHJvZzU2b3VTYVFlOUNRSExjbWV1RlhpUXVMb0lMUlVvUzZyVVNLeEVxbzREdmhCX2dCdGlMenlTVUR4NGlEbVZDbkxEM3RCZWxnMUI0VTlhZ1dldFhDeF9NMndGUlhNUzFUUW4zUFRZYVl2RdIBzgFBVV95cUxPY1NSY1BJdjh2alg0VXpBbmZNUGdJWElfbGFnanlNWXBSUGZkQjg3VkV0ZENFNU9xR19ONjNDLS1aTThxYmRvVlJxYl9aaDNxUzZNT1JDOEhMZEtWTkZDLXVCY2RNdmc0M0M3and3VndPYnUwbkxIMC1oaVZMY0pkYWVkU3hGZlFyR0gycjN3RElQZ0NBQnZzSzZYTlB6ZTlLQ2kwSGc0TE8zZURZV0NqbFFnMkNVNjFLRk1Sdm5ZNkdSb0dFMXdYSVlIT3BIdw?oc=5",
    "fonte": "g1",
    "data": "2026-12-22T13:22:17Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Gestão de portfólio permite ao agro antecipar a inadimplência da carteira",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOU1TNDFtSGY3R3luRnVJaTFKMlRQNWd1Q2NnQWxncXBDLW1UVlVxSXU5QmJTX0JjeDdOZU9rcVhUb2trRUpyS0phcU9wN1pFZ2lBZ3lKcEtvQnhxM0VEU2N2VFVBcmNBY3RWQldxUnZKYnZDbnNabVZqYUZZR0VlNmJMaVphWmc0ME9jZ3RmRVRHejZocl9PTVd1QnF2OUt6WHRLSHZnY2xIYjNpN1ZPWWNLcnBKc1RTRlVPMndabkFad0w1QVdyS0xteFZ2T2RnUl9nR2hNZ08yd9IB2gFBVV95cUxOOU1TNDFtSGY3R3luRnVJaTFKMlRQNWd1Q2NnQWxncXBDLW1UVlVxSXU5QmJTX0JjeDdOZU9rcVhUb2trRUpyS0phcU9wN1pFZ2lBZ3lKcEtvQnhxM0VEU2N2VFVBcmNBY3RWQldxUnZKYnZDbnNabVZqYUZZR0VlNmJMaVphWmc0ME9jZ3RmRVRHejZocl9PTVd1QnF2OUt6WHRLSHZnY2xIYjNpN1ZPWWNLcnBKc1RTRlVPMndabkFad0w1QVdyS0xteFZ2T2RnUl9nR2hNZ08ydw?oc=5",
+   "fonte": "Estado de Minas",
+   "data": "2026-12-22T11:03:00Z",
    "tema": "Dívidas e crédito"
   },
   {
@@ -63,6 +112,13 @@
    "fonte": "InfoMoney",
    "data": "2026-12-21T18:24:35Z",
    "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "Conta Cheia: benefícios e educação financeira além do crédito",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGxrNmFIRldmcjdoVGFYWkJ4MjlKY2RmYlBSUEJLLVozSWx5aVZreENRRlRFTmtpNGx5b2J4ODFZa3VtcVlyaHVGeDB6YkpObGZDMlp3dmw4em85Umt3LXNlVVlpR3J1RzYtQWRJU2Y1Rmc5N1lqRmhESnRsUTdfRUZCSnZNdklNTzl1SEx4Q1U5VnFMQlIxdGljQ3k?oc=5",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-21T17:38:00Z",
+   "tema": "Dívidas e crédito"
   },
   {
    "titulo": "Inadimplência recorde leva síndicos a rever garantias",
@@ -504,62 +560,6 @@
    "fonte": "InfoMoney",
    "data": "2026-12-11T23:29:31Z",
    "tema": "Guardar e investir"
-  },
-  {
-   "titulo": "Às vésperas de caducar, MP do endividamento rural é aprovada pelo Senado",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzNUeUE3djJjNThpQ1llU1pTMjByaWU3Qi1WRzlDREZYdEtxQ09zZHF2UE1NeWtRWlMtRmRNRTlaRmdIdDZGZ3l0QmVqVmNtMUZPUURwMEdYaDZ4eEM5STNybS1LejM4UmZuQ1QwbFVwZmpHWEI3ZGk3MHFpZmx6dVNVV1RoUGNqTUVrYlVGYS1sRVdWeEJKc19NeXM3ajBmT0hLLXZRTzUydw?oc=5",
-   "fonte": "CNN Brasil",
-   "data": "2026-12-11T22:09:33Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
-   "fonte": "g1",
-   "data": "2026-12-11T21:42:34Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T21:32:00Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T21:16:00Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "DESAFIOS DO ENDIVIDAMENTO PARA MÃES SOLO",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWVaVTA3RG53SG5WLWljWFhhZGx6bDFYLV9rMXZEbWN5STkweEZoQjAzQk0tSldTdnZzODNYVlhwQXJpeVBVNzZmRk5lRUJkeTJkaHUwZnZDaFpPQVN1aG8zQWxyb3piLUdpbm1za3hiX3pNVWwtTDB2YzloeDIyRUZWYzR3OFE4TGVlQ28zZXNvQjdNc29HZXRVMTg2bVNuNURfQVMweTZLNWY0OEE?oc=5",
-   "fonte": "GZH",
-   "data": "2026-12-11T19:38:54Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "BB vê risco com inadimplência do agro e atribui ao setor piora de resultado",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXBxdk94ZE9Ra1NqSkZaNmo5VVRrcERiS254b2lEVXlRMlFRVDJLaldWeGliOU1TbTBfWEZGRWxHS1NWbi0wSnM3TE1EM280S0JpZ0IwLUR4WjlOdnZFTFBHVUg4RVo3Y3NRazhNMW9FT0hEVHRoZnZlNjVhbWlTT1kydjNqelpDLXVVLW1IbjNub3JqeERONEtESlZQbzNYbkpQUVh3cEY1WHZXczRz?oc=5",
-   "fonte": "CNN Brasil",
-   "data": "2026-12-11T14:45:58Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-11T14:33:00Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "Brasil tem quase metade da população adulta inadimplente, diz pesquisa",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWXJXMXZXVGRxS1hLQ0M1S2d0UGY5WlNhMFZfUU95aFdaT0FzSkhUVU9oUk9lSVdoMDVNT3ppdUZ3ZUVUb0t3Z3ZKWmNuLWdIdEJ2dHNLLTlDYlNCVFJQMWpqQTBWbm92bk5MRjVFQ01oRHRMZlI1bHhvY1Qxb0NKSDlQN0xtYXhKYlZId2VfMzBHUXJT0gGaAUFVX3lxTFBBZ2tia3NyNFVRWXBuUXNVem9qX2MzUDl2emJJMEwwck9VOHdhOF9JZmRqTVFHZlVuWkJjeEpJaXNKelhlRG1KZEl4QjU0N09IMnBWRFB2Nk91Q2xoZWFPMTgzcl8zbWMxT3dkb1hkVW16THlRQlBwQnBMTkFobkxWN19DR09XYm1tbDh1OGdKOUtCb2RxZVdZV2c?oc=5",
-   "fonte": "Estadão",
-   "data": "2026-12-11T14:13:00Z",
-   "tema": "Dívidas e crédito"
   }
  ]
 }
