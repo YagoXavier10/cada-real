@@ -1,6 +1,83 @@
 {
- "atualizado": "2026-12-23T17:00:10Z",
+ "atualizado": "2026-12-24T17:00:19Z",
  "noticias": [
+  {
+   "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-24T15:52:38Z",
+   "tema": "Renda e benefícios"
+  },
+  {
+   "titulo": "Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União",
+   "link": "https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/",
+   "fonte": "InfoMoney",
+   "data": "2026-12-24T15:20:46Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T15:06:00Z",
+   "tema": "Renda e benefícios"
+  },
+  {
+   "titulo": "Com alto endividamento, 71% dos consumidores procuram preços mais baixos neste fim de ano",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa2pHQTB1Sy0wQWNGeWtsVXlRWnVYX3psWnhVSlNpX2s1bzgzZEJPYkdtczhUNUFMZzZOMDVVTjVmRUdCaFZITTNRVC0tNzY2cmI0cldpTkgtdlhmMnRwd3EtRW02OFFfVzFaYV9TYzhMT2JQbWkxaDJKc2FEQWp6NjJ6RnBRa1ZzaVpYWHV0bDN0MlZIYXRPRFhGUE1xdlJiOUZISE81S3l0UG1Qa205QU9ram1SRkRtemFLU1ZoRjhqOTVDZmJlcy1yNm1KZ2JhUUdSRFVwakVmSVNhcFJF0gHkAUFVX3lxTE1xa1NfcnBNbUhycFhmSnFYcjUwc2JZX3NUS0tuSHRITGJobmNkazE4V2xVMnBXZHYxT1dxUWl0TWhteDlaSDNfckRfZ2FWTjctUTlMa0hFUG1qMW1ybkhYQ3ZnVjVUYXhWRm1vYk4xTjlCM1ZmWUFwdm93cmdyeDEyZ052RWFwMGFieF9vU3VITm1sdTNnaW5qR0VMdVhFZnB5U25RbUhpWlc3QXdTVm10aUhSdWVUMm1iTjRVVGxkZFZBbkZfZzgyUVJ4N1hJT3hEYVNhQTJ5VUFDbG0zcmpvZTNvTw?oc=5",
+   "fonte": "Mercado&Consumo",
+   "data": "2026-12-24T13:13:15Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Entenda as medidas federais de renegociação para enfrentar o endividamento recorde de 2026",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOck1xdmdtdFJnLTNmbmpKVjVRUkt0QjVXemhhdjlfMW14MERoLTdGdm1hUlhSWTRkdVhsMHlRaFVyMHFFUG5yazJGLTZENEhJSDVueDZzZG9BVkduWi0wcmJrN0o1ZGdoX2JzOG9kcGh2VG04anh0cnlTVWg5NjY2b1ZCVWswekI0c0pPNGtQbmNqRjBHZjJsZWZVZ0tieEVyLVFHWHItUVVjZ1dpQVVKejc5QkJLZDBoSUxDYVRGUEpfVjhIWkJhalFwNVlPUQ?oc=5",
+   "fonte": "R7",
+   "data": "2026-12-24T05:00:01Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/24/postos-terao-bombas-de-combustivel-com-protecao-contra-fraude-veja-o-que-muda-para-o-motorista.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-24T03:00:01Z",
+   "tema": "Golpes e apostas"
+  },
+  {
+   "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T00:56:00Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "CMN regulamenta medida que beneficia BB, Bradesco e outros bancos com créditos tributários gerados por inadimplência",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZGFDZ3pyZ3R1NjU3ZHJ0d01QWW9WQTFvR0MzZTFCSldzczhaZGpNbmdHSnc2aTN5cEJjT3ljR0tnelRqVEhPTjJUR1FvQVVYX090VU45c0E2UWJIRGlxWXNZQjQ1U09rclA4RVlpZlltYlc2c0tlUnBUUHY2b3hZODVzcm4yZ3NGZUJuWHJ6T25fR0hxaG9xOXVRcnpLYWt1TGpwU2g1blpzUm96eWdmLXVPN091d2V3NjNuRy00Tl8wRVY1c2owN05zbHlqLXJjNklTM21kYlBFWW1iV29tS3dFaTVwM25rZW9ybWpaanIxeHZXc2VtTmxrLTBHM2lGQ0dqWNIBkwJBVV95cUxQQlotMWk3WDNyYXN0cGJtbzBCTVBLdFRvMS10M2otNV9BRi1LMjFPWm9PMVd2X2dpX0dzSUljQUlId3I1cjJSZFlvbTl6SjBpRHpQZ1dQM0M5Mzk5bVNWLWFkTmdGbTRKcWNaS3lFcHlPZ2YxcWFBd2swb2pvRXFsTFZWay1XU0QxaDVZUjNrTFJPcGVvVE03TmdfeGJkOGZYb2VNNm1Za090ei1PV3ljdDcyT1FLU2dyek9PTjQ5RVFzeFB5Q1Baa1lhU3JDR1NPWFg3NmhPWldDYVEzRjBZNi0xSHVCTnE3YXRpNkhDaHhRRjR3a1dudXBZOE4zdmRRLVQ2OW05S2M5eTNQQVA2bVBPdw?oc=5",
+   "fonte": "O GLOBO",
+   "data": "2026-12-24T00:04:03Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-23T23:21:20Z",
+   "tema": "Preços e consumo"
+  },
+  {
+   "titulo": "Embora ainda elevados, endividamento e inadimplência dos gaúchos engatam nova queda",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb0JnajVVYmVDVjJuV3pEQzFpb29seTBlLWJSWmFPMThjbWVSOUpyTnlXLURpQjRMLV9JWHptd0w4Z2FkQTNZOEVLU0JWTXZZNDJJWndFV2hrOFA4aXU1UzFwc2VSdzhaVHpfa0xveXpSYnVibkdwbnhKNFY1TUxLVkZsVzhrUHdIb2dGWmd2Y01YV1pGdDZ3QUJrNVFWczFQanJsZGJpZDF4NjF0VHdxSE40Mi1VRGNTaklGaDJXbWdOMzFSa1hYRzVNU3V6LXVqYXR0TU9ZeHhxdXpLU2hFbjNNNzdvS0tPNnJQc3diaFAwMXhnNmthdmtaYklkRzM4el8wb1h2UENBb2I5QmZhQjdjaw?oc=5",
+   "fonte": "GZH",
+   "data": "2026-12-23T23:02:23Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Novas bombas de combustível do Brasil prometem dificultar fraudes",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-23T20:00:04Z",
+   "tema": "Golpes e apostas"
+  },
   {
    "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
@@ -483,83 +560,6 @@
    "fonte": "Agência Brasil",
    "data": "2026-12-14T15:05:00Z",
    "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
-   "fonte": "g1",
-   "data": "2026-12-14T12:08:09Z",
-   "tema": "Renda e benefícios"
-  },
-  {
-   "titulo": "Inadimplência dos consumidores gaúchos renova recorde e das empresas segue a maior do país",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOUUFtS21yQjE1TDJkeDFnSWM2OXBpWjZhUmNGR2NGekZMdUJ0enprMmxwN0EyWmhuRXVMZ3NSRWo3SzJoRnVaMFBsMFV3TXhMb2pjamFpSkQ5R251SDNlckRzVTlia0xZMnR6RlpLUEZ3cW9acG1pbVdGbU9GeFdLd3Z4RHVSNmo2M0hYSzFCemdWcnJ1WnJiYnZwdDBnM3pPV2tKbmtKbDZkOWJPNFVRa2lsS29BWUFRMWUtTkJDTzV6X0Z4a1o5Tk11QUJCT2ZyWG94RkJqYjZVZnR6MGF4SUhwZENOZ19lZ2FwZ0tLVXlXdDJGT2plM0tIQmpYeTgyWHlCVW1jNGc2S0ZkNTdRNlFfZ2dFRkt1U1dQSk1B?oc=5",
-   "fonte": "GZH",
-   "data": "2026-12-14T10:32:43Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Endividamento cresce, mas inadimplência cai ao menor nível; entenda a diferença",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnJOMXQ4YVRLMzhORDMxREktc0RPa283YmRIY3B4NG1PeXlGekRGOURyblUydnp1UXZKR1FLd0prX2lfeXM4enVuOWJpNkJQaFJYVG5OYW0zNHktdkpGbjNiNVdsd3JXNnV5bmZPTi1HX3pvekVpZWR4cVgwem9HaERpMlFSWjBSdGFjTEtELUhJcjBuUklidDM0X1YtSEt4blVNSlpaV2N0cDU2NlJlWXNOUGtXMFpqMnJLaQ?oc=5",
-   "fonte": "R7",
-   "data": "2026-12-14T05:00:00Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Ex-BBB, economista Gil do Vigor aposta em educação financeira contra superendividamento",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZXk0XzJ5WVVQVU1lVXk1ZU96TEFWYXh2TzZ2dkJvOHdLbEpnTjNhZVhSUTc4RF9UcFlTQ0NvUk4wZGVWX2VwOElOUHRiSjFGWVdCYWRvX0t2VEFwT3Qzd2hIMkFvMFhielhKOFg3c1Jvd2lrSzF3dHVyLUZrUnhpMWhpdzBVZDhxejlKbU9kREpnaUE0UmVzVG5rOFFmQlJjTV9qejFjbGtqVGVGWnpROFlGNER2VGphOEIzZjZTbGtFWTltZHhibThoLXNwZS0tRXBtWEdyZk5nQdIB6AFBVV95cUxPZ3loUkdJaHZhVktRdVppdzFzUTV0bVdOQlotbkNGbzJsUUtCMFJJaWdtcGJvNjh2bzNzdGN6Mm5XN2RYMThraVh5bGJoM2h5am5XWEFoM3dSYURaaW5ObW1BRGlRTndNNlN2ZWVfUDFMRTNHR1I0MkFWVVNIREpfaDJNTEdrNlFmWEQ2RHNUcTI4UVNSaWZYUVhrWmtueDlrWTFfc3hEd3I1YjhCa3FMMFJEUkFoSzRULXI5eWU5Zk1lVXRuQkJHU1M3UjBYN3RpX3V2aXBMLUN3Ym5BY041eW5QWGtEbFdR?oc=5",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-13T19:07:53Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Endividamento castiga mais pequenos negócios e autônomos",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3B0RTVTUTFhdVE4QjVnUS13MlVGNTNkdmhxaWxRc3ZnaXd5SmQyN2EzUUtJQTlVN0x6RWRkMGxkQjRzNjJMd3otbHE0ZDczVXU3Uk9FYTdJQnFpU1hKRmRUTnRfWDhtOG5pZmlFT29iWUFZZmVYRmczQjVBVjVEYVIxMy1CMkpJUkJVMUFPMWFqaDhJUm1lMHQwRlpLRE14LU5wbkFoWFpkdUxmc3B0enk1UzZfZ9IBxAFBVV95cUxOSlJCcWpvWE9JamJySFdVR2wzRHFOM0dMSzFFNkpJSTZiOXg4WHhsYUdVZVo4Q1lIeWQ0Xzk4VzZUb0NIc3JRa1gxNXN6WlNnb1RYY1lza2tJZlhFQ0lFQkh3QnMyZXR4WWdVQjlzOHNsZmp6d2Mya25SaHppdG9IRF8yMUVvQ1ktbmxzZ3BhcDZ3YUxld2RIYU0yd05pTUpxNGplSC0za3p1WVBIUXczN3Z3WHpMTHlpUlNRd3RTUzRnUWpa?oc=5",
-   "fonte": "O GLOBO",
-   "data": "2026-12-13T07:00:01Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Com endividamento crescendo, veja dicas para pequenos negócios e autônomos sairem do vermelho",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRnJrTHVqXzd2a1UxMjNybXl5RDZha1VpN1BwQ05qMFMxYl9BQ0swLXhtRDZsRU40RUVlcmlZVU9TRHgzZjJ5WVcwekFYVkVPUjlkMGZzcTcyZEF2QUV6QmdNM3p4cUtpTURNZi1iV0pKTUlGZWpFQjhWb1Y2SDNfemhpT21rS19xSzk2ajhjUEdNZ0ZURGl4YWFYbk5HZVNfdjZRalNzcGhGd3gtYTlXODRyM3RZOEs5bW9JRWV1TzNHcmRxcDI2TUtydjl3WjdnekFHRnZ0dFJpXzJxbDF2cnFhUUxpUdIB9AFBVV95cUxNMldjMHdEandieUpybHl3UVFmOTN0RzNXRXptZVY5VWppRjFWRWg1R2pwdU15R21MektPLXlYM2hBT1BJb3ZuTjdPa3ZkRmFhQnZTRzlEYVZpVnFxcFZXWndEWXFnc25YWS0tdG54dGhvNWF1aS1qVWdzYmh5VTA4YlZXTXlqbWdNeWFnMXVvNnpSTmV2SHNCTzd4WE1xdWpYYUVROUxwWW1lMlF1S3FhUEJDaE5mbHhaR1RxWEUzNU5iOGJ6Mk5vZVJJUjdnRzVfcHFhVDI1ZjZnZWN1Z0J0OTBiTnZlaEY1aWxhY1JfNVN6eG5D?oc=5",
-   "fonte": "O GLOBO",
-   "data": "2026-12-13T07:00:01Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Compras de Natal de última hora exigem atenção contra golpes online",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-12T19:25:00Z",
-   "tema": "Golpes e apostas"
-  },
-  {
-   "titulo": "Desenrola é confuso e endividamento deve piorar no Lula 4, diz economista",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1NQZzZaRzhVaW5obzl0bWJWbENQM1lUbkJlUkxIT19tX2pUY3E5QUQwRGhtaWtVYXV6NHNBZ3JHekFBNzIyZ1FtTUZLc2dKejBENUw2ejFJTUstY3ZDNUIzVGY3SUV6Z25pdTVlcE1tYUZzQ05abmM2U3FMQzFaM2dSbGFDNURZcURLV2R3ZXNxY3ZEdGFjQ0xRNy1sN2NFcG9HWmJ0dzgzUnpZTWFITC1UYXlwV28?oc=5",
-   "fonte": "Poder360",
-   "data": "2026-12-12T09:03:05Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
-   "fonte": "g1",
-   "data": "2026-12-12T08:00:01Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "\"Fiz de tudo pra não deixar faltar em casa\": os desafios de mães solo com o endividamento",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdnZwR0hyb2VXN3FYSFlzT3o0ZHV6SW1UUTZKNjFuLTNfSDR3WDNBYk1LMnhadjFoQm5CQndmNkxSTW5razFmMThaUjJzdy1aZkVJYTcxTnFOMTY3Z3FuS2hOWlhQZnlSMm5HY3BneWRYUEhpVnotUHJXcnJXR0xYeHl0M2dQVzFPRWh0bFhXUlUtR0c3c3lSV2ZLVWdlMHFRUUhfYkVMcjQ4YXozRTlsOW4weW1XOWs4NmhDTzFsdUdrSExuZ0otOENBNmxwSXdwT2F6dVNIem8wQlhwR0xWdDFGbUdGVUIyV284bUNuRmxWNjlBYlFHXzJWX1RkMXFWdmxrNw?oc=5",
-   "fonte": "GZH",
-   "data": "2026-12-11T23:42:45Z",
-   "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Recessão à vista, e FIIs taxados: veja destaques do dia 5 no Onde Investir InfoMoney",
-   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
-   "fonte": "InfoMoney",
-   "data": "2026-12-11T23:29:31Z",
-   "tema": "Guardar e investir"
   }
  ]
 }
