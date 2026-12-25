@@ -1,6 +1,27 @@
 {
- "atualizado": "2026-12-24T17:00:19Z",
+ "atualizado": "2026-12-25T17:03:04Z",
  "noticias": [
+  {
+   "titulo": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
+   "link": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/",
+   "fonte": "InfoMoney",
+   "data": "2026-12-25T14:03:32Z",
+   "tema": "Dívidas e crédito"
+  },
+  {
+   "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+   "fonte": "g1",
+   "data": "2026-12-25T03:00:00Z",
+   "tema": "Renda e benefícios"
+  },
+  {
+   "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-24T20:38:00Z",
+   "tema": "Renda e benefícios"
+  },
   {
    "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
    "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
@@ -539,27 +560,6 @@
    "fonte": "g1",
    "data": "2026-12-15T19:35:08Z",
    "tema": "Dívidas e crédito"
-  },
-  {
-   "titulo": "Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-15T14:25:00Z",
-   "tema": "Renda e benefícios"
-  },
-  {
-   "titulo": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-   "fonte": "g1",
-   "data": "2026-12-15T11:08:32Z",
-   "tema": "Preços e consumo"
-  },
-  {
-   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-14T15:05:00Z",
-   "tema": "Preços e consumo"
   }
  ]
 }
